@@ -1,0 +1,205 @@
+<html>
+<head>
+    <title>Coco Бие даалт - Түүх</title>
+        <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            padding: 25px;
+            background-color: #ffffff;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: 200px repeat(3, 1fr);
+            grid-template-rows: 80px 220px 240px 65px;
+            gap: 15px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+        .grid-container > * {
+            border-radius: 18px;
+            border: 2px rgba(0, 0, 0, 0.4);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+        }
+        .nav-box {
+            grid-column: 1 / 2;
+            grid-row: 1 / 2;
+            background-color: #0db39e;
+        }
+        .nav-box .logo {
+            font-size: 1.4rem;
+        }
+        .header-box {
+            grid-column: 2 / 5;
+            grid-row: 1 / 2;
+            background-color: #f03e65;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .header-box h1 {
+            font-size: 1.3rem;
+        }
+        .menu {
+            display: flex;
+            gap: 10px;
+        }
+        .menu button {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 0.95rem;
+            font-weight: bold;
+            padding: 6px 12px;
+            border-radius: 8px;
+        }
+        .menu button.active, .menu button:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+        }
+        .sidebar-box {
+            grid-column: 1 / 2;
+            grid-row: 2 / 4;
+            background-color: #1091f3;
+            justify-content: flex-start;
+        }
+        .sidebar-box h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            width: 100%;
+            border-bottom: 1px rgba(255, 255, 255, 0.4);
+            padding-bottom: 5px;
+        }
+        .sidebar-box ul {
+            width: 100%;
+            text-align: left;
+        }
+        .sidebar-box ul li {
+            margin-bottom: 12px;
+            font-size: 0.9rem;
+            font-weight: normal;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 6px 10px;
+            border-radius: 6px;
+        }
+        .hero-box {
+            grid-column: 2 / 5;
+            grid-row: 2 / 3;
+            background-color: #0eb880;
+        }
+        .hero-box h2 {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+        .hero-box p {
+            font-size: 1rem;
+            font-weight: normal;
+            max-width: 800px;
+        }
+        .card {
+            background-color: #fbbd23;
+            grid-row: 3 / 4;
+            justify-content: space-between;
+            padding: 12px;
+        }
+        .card-img-container {
+            width: 100%;
+            height: 120px;
+            border-radius: 10px;
+            border: 1px dashed rgba(0, 0, 0, 0.2);
+            background-color: rgba(255,255,255,0.4);
+        }
+        .card-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card h4 {
+            font-size: 1.05rem;
+            color: #111;
+            margin-top: 8px;
+        }
+        .card p {
+            font-size: 0.85rem;
+            color: #333;
+            font-weight: normal;
+            margin-top: 4px;
+        }
+        .card-1 { grid-column: 2 / 3; }
+        .card-2 { grid-column: 3 / 4; }
+        .card-3 { grid-column: 4 / 5; }
+        .footer-box {
+            grid-column: 1 / 5;
+            grid-row: 4 / 5;
+            background-color: #9251f6;
+            font-size: 0.95rem;
+        }
+        .page-content {
+            display: none;
+        }
+        .page-content.active {
+            display: contents;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <nav class="nav-box">
+            <div class="logo">Coco</div>
+        </nav>
+        <header class="header-box">
+            <h1>Header</h1>
+            <div class="menu">
+                <a href="index.html">Нүүр</a>
+                <a href="2.html">Дүрүүд</a>
+                <a href="3.html">Дуунууд</a>
+                <a href="4.html" class="active">Түүх</a>
+            </div>
+        </header>
+        <aside class="sidebar-box">
+            <h3>Sidebar</h3>
+            <ul>
+                <li>Үйл явдлын зангилаа</li>
+                <li>Жинхэнэ үнэн илэрсэн нь</li>
+                <li>Киноны гол сургамж</li>
+            </ul>
+        </aside>
+        <main class="hero-box">
+            <h2>Киноны Гол Утга Санаа</h2>
+            <p>Энэхүү бүтээл нь зөвхөн хөгжмийн тухай бус, биднийг өдий зэрэгт хүргэсэн өвөг дээдсээ мартахгүй дурсахын чухлыг өгүүлдэг.</p>
+        </main>
+        <section class="card card-1">
+            <div class="card-img-container">
+                <img src="https://onyxroom.com/wp-content/uploads/2020/11/5-Things-You-Should-Know-About-CoCo-and-Dia-De-Los-Muertos.jpeg" alt="Tradition" class="card-img">
+            </div>
+            <h4>Card 1: Уламжлалт Баяр</h4>
+            <p>Нас барагсдын өдөр зураг тавьж, дурсах ёслол.</p>
+        </section>
+        <section class="card card-2">
+            <div class="card-img-container">
+                <img src="https://i0.wp.com/thehandwrittenpast.com/wp-content/uploads/2018/04/293e64c2af34cef2cf503560d8271047.jpg?resize=309%2C353&ssl=1" alt="Truth" class="card-img">
+            </div>
+            <h4>Card 2: Алдагдсан Түүх</h4>
+            <p>Хэн нь жинхэнэ элэнц өвөө болохыг олж мэдсэн нь.</p>
+        </section>
+        <section class="card card-3">
+            <div class="card-img-container">
+                <img src="https://64.media.tumblr.com/06ae3e455225d0e2bb0116e098a75677/tumblr_p54fe3xBOc1v9oda2o1_540.gifv" alt="End" class="card-img">
+            </div>
+            <h4>Card 3: Эвлэрэл</h4>
+            <p>Гэр бүлийн уучлал ба хөгжмийн хориг цуцлагдсан мөч.</p>
+        </section>
+        <footer class="footer-box">
+            <p>Footer</p>
+        </footer>
+    </div>
+</body>
+</html>
